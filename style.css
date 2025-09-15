@@ -1,0 +1,55 @@
+body
+{
+    display:flex;
+    justify-content:center;
+    height:100vh;
+}
+.container
+{
+    height:720px;
+    width:815px;
+    display:grid;
+    background:black;
+    gap:5px;
+    border:5px solid black;
+    grid-template-columns:100px 200px 100px 400px;
+    grid-template-rows:100px 100px 50px 300px 150px;
+}
+.red
+{
+    background:red;
+    grid-row:span 3;
+}
+.yellow
+{
+    background:yellow;
+    grid-row:span 4;
+}
+.blue1
+{
+    background:blue;
+}
+.blue2
+{
+    background:blue;
+}
+.white1
+{
+    background:#F0F1EC;
+    grid-row:span 2;
+}
+.white2
+{
+    background:#F0F1EC;
+    grid-column:span 2;
+}
+.white3
+{
+    background:#F0F1EC;
+    grid-column:span 3;
+}
+.white4
+{
+    background:#F0F1EC; 
+    grid-column:span 4;
+}
